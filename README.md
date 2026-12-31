@@ -1,5 +1,7 @@
 # meshac
 
+> **Known issue, 1.0.0-beta.1 only: beta.1 sets back honest players during lag or server freezes. Until the next build, set monitorOnly to true, then restart or run /mesh reload.**
+
 a native fabric anticheat. it runs on your server, players install nothing.
 
 i made meshac because the anticheats i tried either missed hacks or punished people for having bad wifi. the second one's worse, so that's the one i'm picky about.

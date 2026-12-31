@@ -8,7 +8,7 @@ this repo is just the downloads and docs. the code isn't here.
 
 ## download
 
-grab the jar for your minecraft version from [releases](../../releases). nothing's up yet.
+grab the jar for your minecraft version from [releases](../../releases).
 
 | minecraft | jar |
 |---|---|
@@ -28,15 +28,13 @@ you need a fabric dedicated server, fabric api and java 25.
 
 ## what to expect
 
-**v1 only alerts.** no check kicks, bans or sets anyone back on its own. it records what it saw and tells your staff, and they decide. i haven't proven any check on real players yet, so treat an alert as a reason to look, not proof.
+**this is a beta. five checks can punish on 26.4.1, 26.4, 26.3 and 26.1.2, two on 26.2.** they're GroundSpeed, GroundSpeedLimit, BounceMotion, ItemUseSpeed and MultiHit (on 26.2 only the two speed checks). they can kick, temp ban if it keeps happening, and some snap players back. they've only been tested with scripts driving the real game, never a human player, and 26.4 wasn't run: it rests on identical code. everything else records what it saw and tells your staff, and they decide. treat an alert as a reason to look, not proof. to keep everything to alerts only, set `monitorOnly` to true and remove those checks from `egregiousChecks`.
 
-what does act: your staff's `/mesh ban` and `/mesh kick`, and one server rule out of the box: you can't put a dragon egg (or a shulker or bundle holding one) into an ender chest. `blockDragonEggInEnderChest=false` turns it off.
+read the release notes for what was tested and the known false alerts.
 
-it doesn't hide terrain, so freecam can still look around underground. anti-xray is experimental and off unless you turn it on. bedrock players aren't covered.
+one server rule works out of the box: you can't put a dragon egg (or a shulker or bundle holding one) into an ender chest. `blockDragonEggInEnderChest=false` turns it off.
 
-## updates
-
-auto update is off unless you turn it on (`"autoUpdate": true`). it only installs releases signed with meshac's release key, and swaps the jar when the server stops.
+it doesn't hide terrain, so freecam can still look around underground. anti-xray is experimental and off unless you turn it on. anti-esp is off in this release. bedrock players aren't checked. if you run geyser, run floodgate too. without it bedrock players are judged as java and can be kicked or temp banned.
 
 ## license
 

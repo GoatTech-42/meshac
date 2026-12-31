@@ -1,7 +1,5 @@
 # meshac
 
-> **Known issue, 1.0.0-beta.1 only: beta.1 sets back honest players during lag or server freezes. Until the next build, set monitorOnly to true, then restart or run /mesh reload.**
-
 a native fabric anticheat. it runs on your server, players install nothing.
 
 i made meshac because the anticheats i tried either missed hacks or punished people for having bad wifi. the second one's worse, so that's the one i'm picky about.
@@ -30,7 +28,9 @@ you need a fabric dedicated server, fabric api and java 25.
 
 ## what to expect
 
-**this is a beta. five checks can punish on 26.4.1, 26.4, 26.3 and 26.1.2, two on 26.2.** they're GroundSpeed, GroundSpeedLimit, BounceMotion, ItemUseSpeed and MultiHit (on 26.2 only the two speed checks). they can kick, temp ban if it keeps happening, and some snap players back. they've only been tested with scripts driving the real game, never a human player, and 26.4 wasn't run: it rests on identical code. everything else records what it saw and tells your staff, and they decide. treat an alert as a reason to look, not proof. to keep everything to alerts only, set `monitorOnly` to true and remove those checks from `egregiousChecks`.
+**this is a beta. three checks can punish on 26.4.1, 26.4, 26.3 and 26.1.2, none on 26.2.** they're BounceMotion, ItemUseSpeed and MultiHit. they can kick, temp ban if it keeps happening, and BounceMotion snaps players back. GroundSpeed and GroundSpeedLimit only alert. the three punishing checks have only been tested with scripts driving the real game, never a human player, and 26.4 wasn't run: it rests on identical code. everything else records what it saw and tells your staff, and they decide. treat an alert as a reason to look, not proof. to keep everything to alerts only, set `monitorOnly` to true and remove those checks from `egregiousChecks`.
+
+If you set monitorOnly to true because of the beta.1 warning, it stays true after the update, so nothing punishes until you set it back to false.
 
 read the release notes for what was tested and the known false alerts.
 

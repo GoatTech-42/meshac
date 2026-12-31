@@ -34,7 +34,7 @@ read the release notes for what was tested and the known false alerts.
 
 one server rule works out of the box: you can't put a dragon egg (or a shulker or bundle holding one) into an ender chest. `blockDragonEggInEnderChest=false` turns it off.
 
-it doesn't hide terrain, so freecam can still look around underground. anti-xray is experimental and off unless you turn it on. anti-esp is off in this release. bedrock players aren't checked. if you run geyser, run floodgate too. without it bedrock players are judged as java and can be kicked or temp banned.
+it doesn't hide terrain, so freecam can still look around underground. Experimental anti-xray, off unless you turn it on. It costs tick time, and one test run showed unexplained position corrections. anti-esp is off in this release. bedrock players aren't checked. if you run geyser, run floodgate too. without it bedrock players are judged as java and can be kicked or temp banned.
 
 ## license
 
